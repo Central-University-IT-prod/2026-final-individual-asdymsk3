@@ -1,0 +1,137 @@
+.light {
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f3f4f6;
+  --color-bg-card: #ffffff;
+  --color-bg-card-hover: #f9fafb;
+  --color-text-primary: #111827;
+  --color-text-secondary: #6b7280;
+  --color-border: #e5e7eb;
+}
+
+/* Root background */
+.light {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+}
+
+/* Gray backgrounds */
+.light .bg-gray-900 {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+.light .bg-gray-800 {
+  background-color: var(--color-bg-card);
+  border-color: var(--color-border);
+}
+
+.light .bg-gray-700 {
+  background-color: var(--color-bg-secondary);
+}
+
+.light .bg-gray-950 {
+  background-color: #e5e7eb;
+  color: var(--color-text-secondary);
+}
+
+/* Text overrides */
+.light .text-white {
+  color: var(--color-text-primary);
+}
+
+.light .text-gray-400 {
+  color: var(--color-text-secondary);
+}
+
+.light .text-gray-300 {
+  color: var(--color-text-primary);
+}
+
+.light .text-gray-500 {
+  color: var(--color-text-secondary);
+}
+
+.light .text-gray-700 {
+  color: var(--color-text-primary);
+}
+
+/* Borders */
+.light .border-gray-700 {
+  border-color: var(--color-border);
+}
+
+.light .border-gray-800 {
+  border-color: var(--color-border);
+}
+
+/* Dark gradient cards (question display, topic cells) → light card in light mode */
+.light .from-gray-800.to-gray-900 {
+  background-image: none;
+  background-color: var(--color-bg-card);
+  border-color: var(--color-border);
+}
+
+.light .bg-gray-900.border-gray-700 {
+  background-color: var(--color-bg-card);
+  border-color: var(--color-border);
+}
+
+/* Inputs */
+.light input {
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+}
+
+.light button {
+  color: inherit;
+}
+
+/* Keyboard badge background */
+.light .bg-gray-700.rounded {
+  background-color: #e5e7eb;
+  color: var(--color-text-primary);
+}
+
+/* Player cards and info backgrounds */
+.light .bg-gray-900.opacity-50 {
+  background-color: #f3f4f6;
+}
+
+/* Waiting buzz card */
+.light .bg-gradient-to-br.from-gray-800 {
+  background-image: none;
+  background-color: var(--color-bg-card);
+}
+
+/* Board topic cells */
+.light .from-gray-800.to-gray-900.rounded-lg {
+  background-image: none;
+  background-color: #e5e7eb;
+  color: var(--color-text-primary);
+}
+
+/* Keyboard key badge */
+.light kbd {
+  background-color: #e5e7eb;
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+/* Statistics modal overlay */
+.light .bg-black\/80 {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Dev mode overlay */
+.light .bg-green-600\/20 {
+  background-color: rgba(22, 163, 74, 0.1);
+}
+
+.light .bg-gray-700.hover\:bg-gray-600 {
+  background-color: #e5e7eb;
+  color: var(--color-text-primary);
+}
+
+.light .bg-gray-700.hover\:bg-gray-600:hover {
+  background-color: #d1d5db;
+}

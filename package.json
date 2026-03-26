@@ -1,0 +1,15 @@
+{
+  "name": "quiz-game",
+  "version": "1.0.0",
+  "description": "app",
+  "scripts": {
+    "build": "cd app && npm ci && npm run build",
+    "start": "npx serve public -l 3000",
+    "dev": "cd app && npm run dev"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
